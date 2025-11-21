@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | MEDLOOT-CENTRE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">MEDLOOT-CENTRE</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="doctors.html">Doctors</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html" class="btn-login">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Appointment Hero -->
+    <section class="appointment-hero">
+        <h1>Book Your Appointment</h1>
+        <p>Schedule a consultation with our expert medical professionals</p>
+    </section>
+
+    <!-- Appointment Form Section -->
+    <section class="appointment-section">
+        <div class="appointment-container">
+            <div class="appointment-card">
+                <h2>Appointment Details</h2>
+                <p class="form-subtitle">Please fill in all the required information</p>
+
+                <form class="appointment-form">
+                    <!-- Full Name -->
+                    <div class="form-group">
+                        <label for="app-name">Full Name *</label>
+                        <input type="text" id="app-name" name="full-name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <!-- Age -->
+                    <div class="form-group">
+                        <label for="app-age">Age *</label>
+                        <input type="number" id="app-age" name="age" placeholder="Enter your age" min="1" max="120" required>
+                    </div>
+
+                    <!-- Select Doctor -->
+                    <div class="form-group">
+                        <label for="app-doctor">Select Doctor *</label>
+                        <select id="app-doctor" name="doctor" required>
+                            <option value="">-- Choose a Doctor --</option>
+                            <option value="dr-james">Dr. James Mitchell - Cardiologist</option>
+                            <option value="dr-sarah">Dr. Sarah Anderson - General Physician</option>
+                            <option value="dr-michael">Dr. Michael Chen - Orthopedic Surgeon</option>
+                            <option value="dr-emily">Dr. Emily Rodriguez - Pediatrician</option>
+                            <option value="dr-robert">Dr. Robert Thompson - Neurologist</option>
+                            <option value="dr-lisa">Dr. Lisa Wagner - Dentist</option>
+                        </select>
+                    </div>
+
+                    <!-- Appointment Date -->
+                    <div class="form-group">
+                        <label for="app-date">Appointment Date *</label>
+                        <input type="date" id="app-date" name="date" required>
+                    </div>
+
+                    <!-- Appointment Time -->
+                    <div class="form-group">
+                        <label for="app-time">Appointment Time *</label>
+                        <select id="app-time" name="time" required>
+                            <option value="">-- Select Time Slot --</option>
+                            <option value="08:00">8:00 AM</option>
+                            <option value="09:00">9:00 AM</option>
+                            <option value="10:00">10:00 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="01:00">1:00 PM</option>
+                            <option value="02:00">2:00 PM</option>
+                            <option value="03:00">3:00 PM</option>
+                            <option value="04:00">4:00 PM</option>
+                            <option value="05:00">5:00 PM</option>
+                        </select>
+                    </div>
+
+                    <!-- Phone Number -->
+                    <div class="form-group">
+                        <label for="app-phone">Phone Number *</label>
+                        <input type="tel" id="app-phone" name="phone" placeholder="(555) 123-4567" required>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="app-email">Email Address</label>
+                        <input type="email" id="app-email" name="email" placeholder="your@email.com">
+                    </div>
+
+                    <!-- Additional Notes -->
+                    <div class="form-group">
+                        <label for="app-notes">Additional Notes</label>
+                        <textarea id="app-notes" name="notes" rows="4" placeholder="Any additional information for the doctor?"></textarea>
+                    </div>
+
+                    <!-- Form Actions -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Book Appointment</button>
+                        <button type="reset" class="btn btn-secondary">Clear Form</button>
+                    </div>
+                </form>
+
+                <div class="appointment-note">
+                    <p>✓ You will receive a confirmation email shortly after booking</p>
+                    <p>✓ Please arrive 10 minutes before your scheduled time</p>
+                    <p>✓ For urgent cases, please call our emergency line at +1 (555) 999-8888</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <h3>How do I cancel my appointment?</h3>
+                <p>You can cancel your appointment 24 hours before the scheduled time through your account or by calling our office.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Can I reschedule my appointment?</h3>
+                <p>Yes, you can reschedule your appointment at least 24 hours before the scheduled time.</p>
+            </div>
+            <div class="faq-item">
+                <h3>What documents do I need to bring?</h3>
+                <p>Please bring a valid ID and any medical records related to your condition.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>MEDLOOT-CENTRE</h4>
+                <p>Dedicated to your health and wellness</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="doctors.html">Our Doctors</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p>Phone: +1 (555) 123-4567</p>
+                <p>Email: info@medloot.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 MEDLOOT-CENTRE. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
